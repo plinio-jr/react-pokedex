@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #222;
+  font-family: "Times New Roman", Times, serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container {
+  color: aliceblue;
+  text-align: center;
+  padding-top: 15px;
+  margin-top: 15px;
+  font-size: 50px;
+}
+
+.find-container {
+  margin-block: 2.5rem;
+  padding: 0.625;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.find {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  box-shadow: 10px 20px 40px rgba(255, 255, 255, 0.1);
+  padding-inline: 1.87rem;
+  border-radius: 0.625rem;
+  width: 0%;
+  color: #615e5e;
+  font-size: 1.25rem;
+  line-height: 2.5rem;
+  transition: 1s;
+}
+
+.find-container svg {
+  color: white;
+}
+
+.find:hover {
+  background-color: white;
+  width: 30%;
+}
+
+.pokemons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, auto));
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+.h2 {
+  width: 50%;
+  height: 40%;
+}
+
+.card {
+  max-width: 350px;
+  padding: 20px;
+  color: #222;
+  text-align: center;
+  border-radius: 20px;
+  background-color: white;
+  overflow: hidden;
+}
+
+.card-image {
+  max-width: 150px;
+}
+
+.type {
+  color: #615e5e;
+  padding-top: 5px;
+  position: relative;
+  top: 45px;
+  transition: top 1s;
+  font-size: 1.25rem;
+}
+
+.card:hover .type {
+  cursor: pointer;
+  top: 0;
+}
+
+.fire {
+  background-color: rgb(255, 78, 9);
+  color: white;
+}
+
+.grass {
+  background-color: rgb(29, 202, 6);
+}
+.water {
+  background-color: blue;
+}
+.water .tipo {
+  color: white;
+}
+
+.card.water {
+  color: white;
+}
+
+.bug {
+  background-color: #768301;
+}
+
+.normal {
+  background-color: white;
+}
+
+.poison {
+  background-color: plum;
+}
+
+.electric {
+  background-color: yellow;
+}
+
+.ground {
+  background-color: rgb(167, 90, 3);
+}
+
+.fairy {
+  background-color: rgb(247, 7, 215);
+}
+
+.fighting {
+  background-color: red;
+}
+
+.psychic {
+  background-color: bisque;
+}
+
+.rock {
+  background-color: #80898b;
+}
+
+.dragon {
+  background-color: darkcyan;
+}
+
+.ghost {
+  background-color: purple;
+}
+
+.ice {
+  background-color: #d5e8f2;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
+
+.steel {
+  background-color: gray;
+}
